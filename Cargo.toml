@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "crates/arena-domain",
+    "apps/arena-simulator",
+    "apps/arena-worker",
+]
+resolver = "3"
